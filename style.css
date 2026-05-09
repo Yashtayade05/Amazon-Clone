@@ -1,0 +1,392 @@
+*{  
+    margin:0;
+    font-family:Arial;
+    border: border-box;
+}
+.navbar{
+    height:60px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content:space-evenly;
+}
+ 
+.nav-logo{
+     height:50px;
+     width:100px;
+
+}
+.logo{
+     background-image: url("amazon-logo-png_seeklogo-286206.png");
+     background-size:cover;
+     height:50px;
+     width: 150px;
+     border-radius: 9px;
+     margin-left: -20px;
+ }
+ .border{
+    border: 1.5px solid transparent;
+ }
+.border:hover{
+    border:1.5px solid white;
+}
+
+/** box2 **/
+
+.add-first{
+    color:#cccccc ;
+    font-size:0.85rem;
+    margin-left:25px;
+
+}
+.add-sec{
+    font-size: 1rem;
+    margin-left:3px;
+}
+.add-icon{
+    display:flex;
+
+}
+/** box3 **/
+.nav-search {
+    display: flex;
+    background-color:rgb(255, 191, 0);
+    width: 620px;
+    height: 40px;
+    border-radius: 4px;
+
+}
+.search-select{
+    background-color:#f3f3f3 ;
+    width: 50px;
+    text-align: center;
+    border-top-left-radius: 4px;
+    border-bottom-left-radius: 4px;
+    border:none;
+}
+.search-input{
+    width:550px ;
+    font-size: 1rem;
+    border: none;
+}
+.search-icon{
+    width:50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom-right-radius: 4px;
+    border-top-right-radius:4px ;
+}
+.nav-search:hover{
+    border:2px solid orange;
+
+}
+/** box4 **/
+span{
+    font-size:0.7rem;
+}
+.nav-second{
+    font-size:0.85;
+    font-w
+}
+/** box6 **/
+.nav-card i{
+    font-size:30px;
+}
+.nav-card{
+    font-size:0.85;
+    font-weight: 700rem;
+}
+/** panel **/
+.panel{
+    height: 30px;
+    background-color:#222f3d;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content: space-evenly;
+ }
+.panel-ops p {
+    display: inline;
+    margin-left:20px ;
+}
+.panel-ops{
+    width: 70%;
+    font-size:0.85rem;
+}
+.panel-deals{
+    font-size:0.90rem;
+    font-weight:700;
+}
+/** hero **/
+
+.hero-section{
+    background-image:url("Ambiant_PC_SVD._SX1500_QL85_.jpg") ;
+    background-size: cover;
+    height: 300px;
+}  
+.blank{
+    background-color:white;
+}  
+.hero-2nd{
+    background-image: url("CASHBACK-STRIPE_PC_400_Sign-in.gif");
+    height:190px;
+    background-size:cover;
+    margin-top: 20px;
+}
+.ceoceries{
+    width: 500px;;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    background-color: #0f1111;
+    color: white;
+    border-radius: 5px;
+}
+/** shop section */
+.shop-section{
+    display:flex;
+    justify-content: space-evenly;
+    margin-top:20px;
+}
+.box{
+    height:500px;
+    width: 23%;
+}
+.box1{
+    background-image: url("Atta_Rice__grains.jpg");
+    background-size: cover;
+}
+.box2{
+    background-image: url("Oil__Ghee.jpg");
+    background-size: cover;
+}
+.box3{
+    background-image: url("Dals__Pulses.jpg");
+    background-size: cover;
+}
+.box4{
+    background-image: url("Masala_sugar__spices.jpg");
+    background-size: cover;
+}
+.border2:hover{
+    border: 2px solid black;
+}
+.shop-section2{
+    display:flex;
+    justify-content: space-evenly;
+    margin-top:20px;
+
+}
+
+.box5{
+    background-image: url("Chocolates__sweets.jpg");
+    background-size: cover;
+}
+.box6{
+    background-image: url("Juices__cold_drinks.jpg");
+    background-size: cover;
+}
+.box7{
+    background-image: url("Noodles__pasta.jpg");
+    background-size: cover;
+}
+.box8{
+    background-image: url("Sauces__spreads.jpg");
+    background-size: cover;
+}
+.shop-section3{
+    display:flex;
+    justify-content: space-evenly;
+    margin-top:20px;
+
+}
+
+.box9{
+    background-image: url("Snacks__biscuits.jpg");
+    background-size: cover;
+}
+.box10{
+    background-image: url("Masala_sugar__spices (1).jpg");
+    background-size: cover;
+}
+.box11{
+    background-image: url("Tea_coffee__drink_mixes_BAU.jpg");
+    background-size: cover;
+}
+.box12{
+    background-image: url("Sauces__spreads.jpg");
+    background-size: cover;
+}
+.beauty-personalcare{
+    width: 500px;
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    background-color: #0f1111;
+    color: white;
+    border-radius: 5px;
+}
+
+/**beauty seaction**/
+
+.beauty{
+    display:flex;
+    justify-content: space-evenly;
+    margin-top:20px;
+}
+.box{
+    height:500px;
+    width: 23%;
+}
+.box1{
+    background-image: url("Bath__body.jpg");
+    background-size: cover;
+}
+.box2{
+    background-image: url("Hair_care.jpg");
+    background-size: cover;
+}
+.box3{
+    background-image: url("Skincare.jpg");
+    background-size: cover;
+}
+.box4{
+    background-image: url("Deos__perfumes.jpg");
+    background-size: cover;
+}
+
+.beauty2{
+    display:flex;
+    justify-content: space-evenly;
+    margin-top:20px;
+
+}
+
+.box5{
+    background-image: url("Chocolates__sweets.jpg");
+    background-size: cover;
+}
+.box6{
+    background-image: url("Juices__cold_drinks.jpg");
+    background-size: cover;
+}
+.box7{
+    background-image: url("Noodles__pasta.jpg");
+    background-size: cover;
+}
+.box8{
+    background-image: url("Sauces__spreads.jpg");
+    background-size: cover;
+}
+.beauty3{
+    display:flex;
+    justify-content: space-evenly;
+    margin-top:20px;
+
+}
+
+.box9{
+    background-image: url("Snacks__biscuits.jpg");
+    background-size: cover;
+}
+.box10{
+    background-image: url("Masala_sugar__spices (1).jpg");
+    background-size: cover;
+}
+.box11{
+    background-image: url("Tea_coffee__drink_mixes_BAU.jpg");
+    background-size: cover;
+}
+.box12{
+    background-image: url("Sauces__spreads.jpg");
+    background-size: cover;
+}
+/** footer **/
+
+.footer{
+    margin-top: 50px;
+}
+
+.foot-panel1{
+    background-color: #37475a;
+    color:white;
+    height: 50px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+    margin-top: 100px;
+}
+.foot-panel2{
+    background-color: #222f3d;
+    color: white;
+    height: 400px;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+ul{
+    margin-top: 20px;
+}
+ul a{
+    display: block;
+    font-size:0.85rem;
+    margin-top: 10px;
+    color: hsl(0, 0%, 87%);
+
+}
+.foot-panel3{
+    height: 70px;
+    background-color: #222f3d;
+    color: white;
+    border-top: 0.5px solid white;
+    display:flex;
+     justify-content: center;
+     align-items: center;
+}
+.logo2{
+    background-image: url("amazon-logo-png_seeklogo-286206.png");
+     background-size:cover;
+     height:50px;
+     width: 150px;
+     border-radius: 9px;
+     
+}
+.search-select2{
+    height: 35px;
+    width: 135px;
+    border-radius: 5px;
+    border: 2px solid white;
+    background-color:#222f3d ;
+    color:white;
+    margin-left: 20px;
+}
+.search-select3{
+    height: 35px;
+    width: 80px;
+    border-radius: 5px;
+    border: 2px solid white;
+    background-color:#222f3d ;
+    color:white;
+    margin-left: 20px;
+}
+.foot-panel4{
+    background-color:#0f1111 ;
+    color:white;
+    height: 60px;
+    font-size: 0.7rem;
+    text-align: center;
+    padding-top: 25px;
+    /*display: flex;
+    justify-content:center;
+    align-items: center;*/
+}
+.pages{
+  font-size: 0.7rem;
+}
+.copyright{
+    padding-top:5px;
+}
+
